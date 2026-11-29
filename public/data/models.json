@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 476,
+  "total_models": 475,
   "free_models_count": 13,
-  "paid_models_count": 463,
+  "paid_models_count": 462,
   "free_models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -595,8 +595,8 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1103,
-            "win_rate": 35.3,
+            "elo": 1100,
+            "win_rate": 35.2,
             "rank": 43
           },
           {
@@ -638,7 +638,7 @@
             "arena": "models",
             "category": "svg",
             "elo": 1111,
-            "win_rate": 31.9,
+            "win_rate": 31.8,
             "rank": 78
           },
           {
@@ -819,8 +819,8 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1073,
-            "win_rate": 34.7,
+            "elo": 1078,
+            "win_rate": 35,
             "rank": 47
           },
           {
@@ -848,7 +848,7 @@
             "arena": "models",
             "category": "gamedev",
             "elo": 1065,
-            "win_rate": 26.8,
+            "win_rate": 26.9,
             "rank": 111
           },
           {
@@ -861,9 +861,9 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1205,
-            "win_rate": 34.5,
-            "rank": 94
+            "elo": 1206,
+            "win_rate": 34.6,
+            "rank": 93
           }
         ],
         "artificial_analysis": {
@@ -1709,8 +1709,8 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1103,
-                "win_rate": 35.3,
+                "elo": 1100,
+                "win_rate": 35.2,
                 "rank": 43
               },
               {
@@ -1752,7 +1752,7 @@
                 "arena": "models",
                 "category": "svg",
                 "elo": 1111,
-                "win_rate": 31.9,
+                "win_rate": 31.8,
                 "rank": 78
               },
               {
@@ -1933,8 +1933,8 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1073,
-                "win_rate": 34.7,
+                "elo": 1078,
+                "win_rate": 35,
                 "rank": 47
               },
               {
@@ -1962,7 +1962,7 @@
                 "arena": "models",
                 "category": "gamedev",
                 "elo": 1065,
-                "win_rate": 26.8,
+                "win_rate": 26.9,
                 "rank": 111
               },
               {
@@ -1975,9 +1975,9 @@
               {
                 "arena": "models",
                 "category": "website",
-                "elo": 1205,
-                "win_rate": 34.5,
-                "rank": 94
+                "elo": 1206,
+                "win_rate": 34.6,
+                "rank": 93
               }
             ],
             "artificial_analysis": {
@@ -2229,5 +2229,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-28T19:23:48+00:00"
+  "updated_at": "2026-11-29T05:38:36+00:00"
 }
