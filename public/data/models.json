@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 475,
+  "total_models": 474,
   "free_models_count": 13,
-  "paid_models_count": 462,
+  "paid_models_count": 461,
   "free_models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -595,15 +595,15 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1101,
-            "win_rate": 35.2,
-            "rank": 44
+            "elo": 1091,
+            "win_rate": 34.3,
+            "rank": 45
           },
           {
             "arena": "models",
             "category": "3d",
             "elo": 1093,
-            "win_rate": 37.8,
+            "win_rate": 37.7,
             "rank": 92
           },
           {
@@ -611,7 +611,7 @@
             "category": "asciiart",
             "elo": 1102,
             "win_rate": 39,
-            "rank": 64
+            "rank": 65
           },
           {
             "arena": "models",
@@ -623,9 +623,9 @@
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1136,
-            "win_rate": 37.4,
-            "rank": 92
+            "elo": 1135,
+            "win_rate": 37.3,
+            "rank": 93
           },
           {
             "arena": "models",
@@ -637,21 +637,21 @@
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1111,
+            "elo": 1110,
             "win_rate": 31.8,
-            "rank": 78
+            "rank": 79
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1121,
-            "win_rate": 35.3,
+            "elo": 1122,
+            "win_rate": 35.4,
             "rank": 97
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1180,
+            "elo": 1179,
             "win_rate": 34.4,
             "rank": 104
           }
@@ -818,17 +818,24 @@
         "design_arena": [
           {
             "arena": "agents",
+            "category": "codetovideo",
+            "elo": 877,
+            "win_rate": 18.9,
+            "rank": 29
+          },
+          {
+            "arena": "agents",
             "category": "pdf",
-            "elo": 1084,
-            "win_rate": 35.9,
+            "elo": 1080,
+            "win_rate": 35.2,
             "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1089,
-            "win_rate": 28.5,
-            "rank": 94
+            "elo": 1088,
+            "win_rate": 28.3,
+            "rank": 95
           },
           {
             "arena": "models",
@@ -842,7 +849,7 @@
             "category": "dataviz",
             "elo": 1097,
             "win_rate": 27.5,
-            "rank": 108
+            "rank": 109
           },
           {
             "arena": "models",
@@ -853,16 +860,23 @@
           },
           {
             "arena": "models",
+            "category": "svg",
+            "elo": 1111,
+            "win_rate": 25.9,
+            "rank": 78
+          },
+          {
+            "arena": "models",
             "category": "uicomponent",
-            "elo": 1140,
-            "win_rate": 32.5,
-            "rank": 87
+            "elo": 1142,
+            "win_rate": 32.8,
+            "rank": 88
           },
           {
             "arena": "models",
             "category": "website",
             "elo": 1206,
-            "win_rate": 34.6,
+            "win_rate": 34.5,
             "rank": 93
           }
         ],
@@ -1709,15 +1723,15 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1101,
-                "win_rate": 35.2,
-                "rank": 44
+                "elo": 1091,
+                "win_rate": 34.3,
+                "rank": 45
               },
               {
                 "arena": "models",
                 "category": "3d",
                 "elo": 1093,
-                "win_rate": 37.8,
+                "win_rate": 37.7,
                 "rank": 92
               },
               {
@@ -1725,7 +1739,7 @@
                 "category": "asciiart",
                 "elo": 1102,
                 "win_rate": 39,
-                "rank": 64
+                "rank": 65
               },
               {
                 "arena": "models",
@@ -1737,9 +1751,9 @@
               {
                 "arena": "models",
                 "category": "dataviz",
-                "elo": 1136,
-                "win_rate": 37.4,
-                "rank": 92
+                "elo": 1135,
+                "win_rate": 37.3,
+                "rank": 93
               },
               {
                 "arena": "models",
@@ -1751,21 +1765,21 @@
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1111,
+                "elo": 1110,
                 "win_rate": 31.8,
-                "rank": 78
+                "rank": 79
               },
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1121,
-                "win_rate": 35.3,
+                "elo": 1122,
+                "win_rate": 35.4,
                 "rank": 97
               },
               {
                 "arena": "models",
                 "category": "website",
-                "elo": 1180,
+                "elo": 1179,
                 "win_rate": 34.4,
                 "rank": 104
               }
@@ -1932,17 +1946,24 @@
             "design_arena": [
               {
                 "arena": "agents",
+                "category": "codetovideo",
+                "elo": 877,
+                "win_rate": 18.9,
+                "rank": 29
+              },
+              {
+                "arena": "agents",
                 "category": "pdf",
-                "elo": 1084,
-                "win_rate": 35.9,
+                "elo": 1080,
+                "win_rate": 35.2,
                 "rank": 46
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1089,
-                "win_rate": 28.5,
-                "rank": 94
+                "elo": 1088,
+                "win_rate": 28.3,
+                "rank": 95
               },
               {
                 "arena": "models",
@@ -1956,7 +1977,7 @@
                 "category": "dataviz",
                 "elo": 1097,
                 "win_rate": 27.5,
-                "rank": 108
+                "rank": 109
               },
               {
                 "arena": "models",
@@ -1967,16 +1988,23 @@
               },
               {
                 "arena": "models",
+                "category": "svg",
+                "elo": 1111,
+                "win_rate": 25.9,
+                "rank": 78
+              },
+              {
+                "arena": "models",
                 "category": "uicomponent",
-                "elo": 1140,
-                "win_rate": 32.5,
-                "rank": 87
+                "elo": 1142,
+                "win_rate": 32.8,
+                "rank": 88
               },
               {
                 "arena": "models",
                 "category": "website",
                 "elo": 1206,
-                "win_rate": 34.6,
+                "win_rate": 34.5,
                 "rank": 93
               }
             ],
@@ -2229,5 +2257,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T19:44:50+00:00"
+  "updated_at": "2026-11-30T06:12:21+00:00"
 }
