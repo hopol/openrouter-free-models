@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 472,
+  "total_models": 468,
   "free_models_count": 13,
-  "paid_models_count": 459,
+  "paid_models_count": 455,
   "free_models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -617,7 +617,7 @@
             "arena": "models",
             "category": "codecategories",
             "elo": 1184,
-            "win_rate": 35.4,
+            "win_rate": 35.3,
             "rank": 97
           },
           {
@@ -645,7 +645,7 @@
             "arena": "models",
             "category": "uicomponent",
             "elo": 1121,
-            "win_rate": 35.4,
+            "win_rate": 35.3,
             "rank": 97
           },
           {
@@ -820,42 +820,42 @@
             "arena": "agents",
             "category": "codetovideo",
             "elo": 877,
-            "win_rate": 18.8,
+            "win_rate": 18.7,
             "rank": 30
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1074,
+            "elo": 1075,
             "win_rate": 33.9,
-            "rank": 46
+            "rank": 47
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1087,
-            "win_rate": 28.1,
-            "rank": 96
+            "elo": 1083,
+            "win_rate": 27.7,
+            "rank": 97
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1189,
-            "win_rate": 31.9,
+            "elo": 1188,
+            "win_rate": 31.8,
             "rank": 95
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1097,
+            "elo": 1095,
             "win_rate": 27.5,
             "rank": 109
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1068,
-            "win_rate": 27.1,
+            "elo": 1067,
+            "win_rate": 26.9,
             "rank": 108
           },
           {
@@ -863,7 +863,7 @@
             "category": "svg",
             "elo": 1112,
             "win_rate": 25.8,
-            "rank": 79
+            "rank": 78
           },
           {
             "arena": "models",
@@ -876,7 +876,7 @@
             "arena": "models",
             "category": "website",
             "elo": 1206,
-            "win_rate": 34.6,
+            "win_rate": 34.5,
             "rank": 93
           }
         ],
@@ -1745,7 +1745,7 @@
                 "arena": "models",
                 "category": "codecategories",
                 "elo": 1184,
-                "win_rate": 35.4,
+                "win_rate": 35.3,
                 "rank": 97
               },
               {
@@ -1773,7 +1773,7 @@
                 "arena": "models",
                 "category": "uicomponent",
                 "elo": 1121,
-                "win_rate": 35.4,
+                "win_rate": 35.3,
                 "rank": 97
               },
               {
@@ -1948,42 +1948,42 @@
                 "arena": "agents",
                 "category": "codetovideo",
                 "elo": 877,
-                "win_rate": 18.8,
+                "win_rate": 18.7,
                 "rank": 30
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1074,
+                "elo": 1075,
                 "win_rate": 33.9,
-                "rank": 46
+                "rank": 47
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1087,
-                "win_rate": 28.1,
-                "rank": 96
+                "elo": 1083,
+                "win_rate": 27.7,
+                "rank": 97
               },
               {
                 "arena": "models",
                 "category": "codecategories",
-                "elo": 1189,
-                "win_rate": 31.9,
+                "elo": 1188,
+                "win_rate": 31.8,
                 "rank": 95
               },
               {
                 "arena": "models",
                 "category": "dataviz",
-                "elo": 1097,
+                "elo": 1095,
                 "win_rate": 27.5,
                 "rank": 109
               },
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1068,
-                "win_rate": 27.1,
+                "elo": 1067,
+                "win_rate": 26.9,
                 "rank": 108
               },
               {
@@ -1991,7 +1991,7 @@
                 "category": "svg",
                 "elo": 1112,
                 "win_rate": 25.8,
-                "rank": 79
+                "rank": 78
               },
               {
                 "arena": "models",
@@ -2004,7 +2004,7 @@
                 "arena": "models",
                 "category": "website",
                 "elo": 1206,
-                "win_rate": 34.6,
+                "win_rate": 34.5,
                 "rank": 93
               }
             ],
@@ -2257,5 +2257,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T00:44:06+00:00"
+  "updated_at": "2026-12-01T14:17:44+00:00"
 }
