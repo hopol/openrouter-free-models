@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 468,
+  "total_models": 465,
   "free_models_count": 13,
-  "paid_models_count": 455,
+  "paid_models_count": 452,
   "free_models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -595,7 +595,7 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1088,
+            "elo": 1091,
             "win_rate": 33.8,
             "rank": 44
           },
@@ -609,9 +609,9 @@
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1099,
+            "elo": 1098,
             "win_rate": 39.2,
-            "rank": 62
+            "rank": 64
           },
           {
             "arena": "models",
@@ -623,15 +623,15 @@
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1135,
+            "elo": 1134,
             "win_rate": 37.3,
             "rank": 93
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1109,
-            "win_rate": 35.3,
+            "elo": 1108,
+            "win_rate": 35.2,
             "rank": 92
           },
           {
@@ -644,8 +644,8 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1121,
-            "win_rate": 35.3,
+            "elo": 1122,
+            "win_rate": 35.5,
             "rank": 97
           },
           {
@@ -819,22 +819,22 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 877,
-            "win_rate": 18.7,
-            "rank": 30
+            "elo": 878,
+            "win_rate": 19,
+            "rank": 31
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1075,
-            "win_rate": 33.9,
+            "elo": 1073,
+            "win_rate": 33.6,
             "rank": 47
           },
           {
             "arena": "models",
             "category": "3d",
             "elo": 1083,
-            "win_rate": 27.7,
+            "win_rate": 27.6,
             "rank": 97
           },
           {
@@ -877,7 +877,7 @@
             "category": "website",
             "elo": 1206,
             "win_rate": 34.5,
-            "rank": 93
+            "rank": 94
           }
         ],
         "artificial_analysis": {
@@ -971,85 +971,6 @@
       ]
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "canonical_slug": "particle-ai/particle-1-20261027",
-      "hugging_face_id": null,
-      "name": "Particle AI: Particle-1 (free)",
-      "created": 1793207893,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "max",
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "high"
-      }
-    },
-    {
       "id": "recursive/flint-v1.0:free",
       "canonical_slug": "recursive/flint-v1.0-20261021",
       "hugging_face_id": "RecursiveSI/flint",
@@ -1107,6 +1028,53 @@
       "reasoning": {
         "mandatory": true
       }
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "canonical_slug": "scaledown/toolcall-20261201",
+      "hugging_face_id": null,
+      "name": "ScaleDown: Toolcall (free)",
+      "created": 1796133865,
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 900000,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "tool_choice",
+        "tools"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/scaledown/toolcall-20261201/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ]
     }
   ],
   "companies": {
@@ -1723,7 +1691,7 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1088,
+                "elo": 1091,
                 "win_rate": 33.8,
                 "rank": 44
               },
@@ -1737,9 +1705,9 @@
               {
                 "arena": "models",
                 "category": "asciiart",
-                "elo": 1099,
+                "elo": 1098,
                 "win_rate": 39.2,
-                "rank": 62
+                "rank": 64
               },
               {
                 "arena": "models",
@@ -1751,15 +1719,15 @@
               {
                 "arena": "models",
                 "category": "dataviz",
-                "elo": 1135,
+                "elo": 1134,
                 "win_rate": 37.3,
                 "rank": 93
               },
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1109,
-                "win_rate": 35.3,
+                "elo": 1108,
+                "win_rate": 35.2,
                 "rank": 92
               },
               {
@@ -1772,8 +1740,8 @@
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1121,
-                "win_rate": 35.3,
+                "elo": 1122,
+                "win_rate": 35.5,
                 "rank": 97
               },
               {
@@ -1947,22 +1915,22 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 877,
-                "win_rate": 18.7,
-                "rank": 30
+                "elo": 878,
+                "win_rate": 19,
+                "rank": 31
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1075,
-                "win_rate": 33.9,
+                "elo": 1073,
+                "win_rate": 33.6,
                 "rank": 47
               },
               {
                 "arena": "models",
                 "category": "3d",
                 "elo": 1083,
-                "win_rate": 27.7,
+                "win_rate": 27.6,
                 "rank": 97
               },
               {
@@ -2005,7 +1973,7 @@
                 "category": "website",
                 "elo": 1206,
                 "win_rate": 34.5,
-                "rank": 93
+                "rank": 94
               }
             ],
             "artificial_analysis": {
@@ -2106,91 +2074,6 @@
         }
       ]
     },
-    "particle-ai": {
-      "name": "particle-ai",
-      "count": 1,
-      "models": [
-        {
-          "id": "particle-ai/particle-1:free",
-          "canonical_slug": "particle-ai/particle-1-20261027",
-          "hugging_face_id": null,
-          "name": "Particle AI: Particle-1 (free)",
-          "created": 1793207893,
-          "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-          "context_length": 1048576,
-          "architecture": {
-            "modality": "text+image->text",
-            "input_modalities": [
-              "text",
-              "image"
-            ],
-            "output_modalities": [
-              "text"
-            ],
-            "tokenizer": "Other",
-            "instruct_type": null
-          },
-          "pricing": {
-            "prompt": "0",
-            "completion": "0"
-          },
-          "top_provider": {
-            "context_length": 1048576,
-            "max_completion_tokens": 943718,
-            "is_moderated": false
-          },
-          "per_request_limits": null,
-          "supported_parameters": [
-            "frequency_penalty",
-            "include_reasoning",
-            "logprobs",
-            "max_tokens",
-            "min_p",
-            "presence_penalty",
-            "reasoning",
-            "reasoning_effort",
-            "repetition_penalty",
-            "response_format",
-            "seed",
-            "stop",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_k",
-            "top_logprobs",
-            "top_p"
-          ],
-          "default_parameters": {},
-          "supported_voices": null,
-          "knowledge_cutoff": null,
-          "expiration_date": null,
-          "links": {
-            "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
-          },
-          "endpoints": [
-            "/api/v1/chat/completions",
-            "/api/v1/completions",
-            "/api/v1/messages",
-            "/api/v1/responses"
-          ],
-          "reasoning": {
-            "mandatory": false,
-            "default_enabled": true,
-            "supported_efforts": [
-              "max",
-              "xhigh",
-              "high",
-              "medium",
-              "low",
-              "minimal",
-              "none"
-            ],
-            "default_effort": "high"
-          }
-        }
-      ]
-    },
     "recursive": {
       "name": "recursive",
       "count": 1,
@@ -2255,7 +2138,60 @@
           }
         }
       ]
+    },
+    "scaledown": {
+      "name": "scaledown",
+      "count": 1,
+      "models": [
+        {
+          "id": "scaledown/toolcall:free",
+          "canonical_slug": "scaledown/toolcall-20261201",
+          "hugging_face_id": null,
+          "name": "ScaleDown: Toolcall (free)",
+          "created": 1796133865,
+          "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+          "context_length": 1000000,
+          "architecture": {
+            "modality": "text->text",
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 1000000,
+            "max_completion_tokens": 900000,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "tool_choice",
+            "tools"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/scaledown/toolcall-20261201/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ]
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-01T14:17:44+00:00"
+  "updated_at": "2026-12-02T09:51:26+00:00"
 }
