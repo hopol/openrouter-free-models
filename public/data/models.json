@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 464,
-  "free_models_count": 13,
-  "paid_models_count": 451,
+  "total_models": 468,
+  "free_models_count": 15,
+  "paid_models_count": 453,
   "free_models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -595,57 +595,57 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1097,
-            "win_rate": 34.2,
+            "elo": 1085,
+            "win_rate": 32.9,
             "rank": 44
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1084,
-            "win_rate": 36.9,
+            "elo": 1083,
+            "win_rate": 36.8,
             "rank": 97
           },
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1098,
+            "elo": 1096,
             "win_rate": 39.2,
-            "rank": 64
+            "rank": 65
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1182,
+            "elo": 1183,
             "win_rate": 35,
             "rank": 100
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1136,
+            "elo": 1135,
             "win_rate": 37.4,
-            "rank": 94
+            "rank": 95
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1101,
-            "win_rate": 34.5,
+            "elo": 1098,
+            "win_rate": 34.4,
             "rank": 93
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1112,
-            "win_rate": 31.8,
-            "rank": 80
+            "elo": 1111,
+            "win_rate": 31.9,
+            "rank": 81
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1122,
-            "win_rate": 35.3,
+            "elo": 1121,
+            "win_rate": 35.4,
             "rank": 97
           },
           {
@@ -819,65 +819,65 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 873,
-            "win_rate": 18.6,
-            "rank": 31
+            "elo": 903,
+            "win_rate": 20.6,
+            "rank": 34
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1073,
-            "win_rate": 33.6,
+            "elo": 1083,
+            "win_rate": 34.8,
             "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1076,
-            "win_rate": 26.7,
-            "rank": 99
+            "elo": 1067,
+            "win_rate": 25.8,
+            "rank": 100
           },
           {
             "arena": "models",
             "category": "codecategories",
             "elo": 1187,
-            "win_rate": 31.5,
+            "win_rate": 31.4,
             "rank": 95
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1096,
-            "win_rate": 27.8,
+            "elo": 1103,
+            "win_rate": 28.6,
             "rank": 109
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1062,
+            "elo": 1060,
             "win_rate": 26.4,
-            "rank": 110
+            "rank": 108
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1117,
-            "win_rate": 26.2,
-            "rank": 78
+            "elo": 1116,
+            "win_rate": 26.1,
+            "rank": 79
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1142,
-            "win_rate": 32.6,
-            "rank": 88
+            "elo": 1138,
+            "win_rate": 32.3,
+            "rank": 87
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1203,
+            "elo": 1204,
             "win_rate": 34.3,
-            "rank": 95
+            "rank": 94
           }
         ],
         "artificial_analysis": {
@@ -971,12 +971,91 @@
       ]
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "hugging_face_id": "RecursiveSI/flint",
-      "name": "Recursive: Flint (free)",
-      "created": 1792622765,
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "hugging_face_id": null,
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "hugging_face_id": "RecursiveSI/flint-v1.1",
+      "name": "Recursive: Flint 1.1 (free)",
+      "created": 1796248465,
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
       "context_length": 262144,
       "architecture": {
         "modality": "text->text",
@@ -1014,10 +1093,10 @@
       ],
       "default_parameters": {},
       "supported_voices": null,
-      "knowledge_cutoff": null,
+      "knowledge_cutoff": "2026-06-01",
       "expiration_date": null,
       "links": {
-        "details": "/api/v1/models/recursive/flint-v1.0-20261021/endpoints"
+        "details": "/api/v1/models/recursive/flint-v1.1-20261202/endpoints"
       },
       "endpoints": [
         "/api/v1/chat/completions",
@@ -1075,6 +1154,69 @@
         "/api/v1/messages",
         "/api/v1/responses"
       ]
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "canonical_slug": "~recursive/flint-latest",
+      "alias_target": {
+        "slug": "recursive/flint-v1.1",
+        "name": "Recursive: Flint 1.1"
+      },
+      "hugging_face_id": null,
+      "name": "Recursive: Flint Latest (free)",
+      "created": 1796252847,
+      "description": "This model always redirects to the latest model in the Flint family.",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Router",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": "2026-06-01",
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/~recursive/flint-latest/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true
+      }
     }
   ],
   "companies": {
@@ -1691,57 +1833,57 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1097,
-                "win_rate": 34.2,
+                "elo": 1085,
+                "win_rate": 32.9,
                 "rank": 44
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1084,
-                "win_rate": 36.9,
+                "elo": 1083,
+                "win_rate": 36.8,
                 "rank": 97
               },
               {
                 "arena": "models",
                 "category": "asciiart",
-                "elo": 1098,
+                "elo": 1096,
                 "win_rate": 39.2,
-                "rank": 64
+                "rank": 65
               },
               {
                 "arena": "models",
                 "category": "codecategories",
-                "elo": 1182,
+                "elo": 1183,
                 "win_rate": 35,
                 "rank": 100
               },
               {
                 "arena": "models",
                 "category": "dataviz",
-                "elo": 1136,
+                "elo": 1135,
                 "win_rate": 37.4,
-                "rank": 94
+                "rank": 95
               },
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1101,
-                "win_rate": 34.5,
+                "elo": 1098,
+                "win_rate": 34.4,
                 "rank": 93
               },
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1112,
-                "win_rate": 31.8,
-                "rank": 80
+                "elo": 1111,
+                "win_rate": 31.9,
+                "rank": 81
               },
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1122,
-                "win_rate": 35.3,
+                "elo": 1121,
+                "win_rate": 35.4,
                 "rank": 97
               },
               {
@@ -1915,65 +2057,65 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 873,
-                "win_rate": 18.6,
-                "rank": 31
+                "elo": 903,
+                "win_rate": 20.6,
+                "rank": 34
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1073,
-                "win_rate": 33.6,
+                "elo": 1083,
+                "win_rate": 34.8,
                 "rank": 46
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1076,
-                "win_rate": 26.7,
-                "rank": 99
+                "elo": 1067,
+                "win_rate": 25.8,
+                "rank": 100
               },
               {
                 "arena": "models",
                 "category": "codecategories",
                 "elo": 1187,
-                "win_rate": 31.5,
+                "win_rate": 31.4,
                 "rank": 95
               },
               {
                 "arena": "models",
                 "category": "dataviz",
-                "elo": 1096,
-                "win_rate": 27.8,
+                "elo": 1103,
+                "win_rate": 28.6,
                 "rank": 109
               },
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1062,
+                "elo": 1060,
                 "win_rate": 26.4,
-                "rank": 110
+                "rank": 108
               },
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1117,
-                "win_rate": 26.2,
-                "rank": 78
+                "elo": 1116,
+                "win_rate": 26.1,
+                "rank": 79
               },
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1142,
-                "win_rate": 32.6,
-                "rank": 88
+                "elo": 1138,
+                "win_rate": 32.3,
+                "rank": 87
               },
               {
                 "arena": "models",
                 "category": "website",
-                "elo": 1203,
+                "elo": 1204,
                 "win_rate": 34.3,
-                "rank": 95
+                "rank": 94
               }
             ],
             "artificial_analysis": {
@@ -2074,17 +2216,102 @@
         }
       ]
     },
+    "particle-ai": {
+      "name": "particle-ai",
+      "count": 1,
+      "models": [
+        {
+          "id": "particle-ai/particle-1:free",
+          "canonical_slug": "particle-ai/particle-1-20261027",
+          "hugging_face_id": null,
+          "name": "Particle AI: Particle-1 (free)",
+          "created": 1793207893,
+          "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "text+image->text",
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 943718,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ],
+          "reasoning": {
+            "mandatory": false,
+            "default_enabled": true,
+            "supported_efforts": [
+              "max",
+              "xhigh",
+              "high",
+              "medium",
+              "low",
+              "minimal",
+              "none"
+            ],
+            "default_effort": "high"
+          }
+        }
+      ]
+    },
     "recursive": {
       "name": "recursive",
       "count": 1,
       "models": [
         {
-          "id": "recursive/flint-v1.0:free",
-          "canonical_slug": "recursive/flint-v1.0-20261021",
-          "hugging_face_id": "RecursiveSI/flint",
-          "name": "Recursive: Flint (free)",
-          "created": 1792622765,
-          "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+          "id": "recursive/flint-v1.1:free",
+          "canonical_slug": "recursive/flint-v1.1-20261202",
+          "hugging_face_id": "RecursiveSI/flint-v1.1",
+          "name": "Recursive: Flint 1.1 (free)",
+          "created": 1796248465,
+          "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
           "context_length": 262144,
           "architecture": {
             "modality": "text->text",
@@ -2122,10 +2349,10 @@
           ],
           "default_parameters": {},
           "supported_voices": null,
-          "knowledge_cutoff": null,
+          "knowledge_cutoff": "2026-06-01",
           "expiration_date": null,
           "links": {
-            "details": "/api/v1/models/recursive/flint-v1.0-20261021/endpoints"
+            "details": "/api/v1/models/recursive/flint-v1.1-20261202/endpoints"
           },
           "endpoints": [
             "/api/v1/chat/completions",
@@ -2191,7 +2418,76 @@
           ]
         }
       ]
+    },
+    "~recursive": {
+      "name": "~recursive",
+      "count": 1,
+      "models": [
+        {
+          "id": "~recursive/flint-latest:free",
+          "canonical_slug": "~recursive/flint-latest",
+          "alias_target": {
+            "slug": "recursive/flint-v1.1",
+            "name": "Recursive: Flint 1.1"
+          },
+          "hugging_face_id": null,
+          "name": "Recursive: Flint Latest (free)",
+          "created": 1796252847,
+          "description": "This model always redirects to the latest model in the Flint family.",
+          "context_length": 262144,
+          "architecture": {
+            "modality": "text->text",
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Router",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 262144,
+            "max_completion_tokens": 235929,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "reasoning",
+            "response_format",
+            "seed",
+            "stop",
+            "temperature",
+            "tools",
+            "top_logprobs",
+            "top_p"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": "2026-06-01",
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/~recursive/flint-latest/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ],
+          "reasoning": {
+            "mandatory": true
+          }
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-02T20:05:28+00:00"
+  "updated_at": "2026-12-03T14:13:40+00:00"
 }
