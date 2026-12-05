@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 474,
-  "free_models_count": 15,
-  "paid_models_count": 459,
+  "total_models": 472,
+  "free_models_count": 16,
+  "paid_models_count": 456,
   "free_models": [
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -603,15 +603,15 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1087,
-            "win_rate": 34.1,
+            "elo": 1095,
+            "win_rate": 34.8,
             "rank": 44
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1082,
-            "win_rate": 36.9,
+            "elo": 1081,
+            "win_rate": 36.8,
             "rank": 97
           },
           {
@@ -624,7 +624,7 @@
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1182,
+            "elo": 1183,
             "win_rate": 34.9,
             "rank": 100
           },
@@ -638,9 +638,9 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1096,
-            "win_rate": 34.4,
-            "rank": 93
+            "elo": 1097,
+            "win_rate": 34.3,
+            "rank": 95
           },
           {
             "arena": "models",
@@ -654,7 +654,7 @@
             "category": "uicomponent",
             "elo": 1118,
             "win_rate": 35.3,
-            "rank": 98
+            "rank": 97
           },
           {
             "arena": "models",
@@ -829,21 +829,21 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 908,
-            "win_rate": 20.9,
+            "elo": 909,
+            "win_rate": 21.5,
             "rank": 35
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1080,
-            "win_rate": 34.7,
+            "elo": 1086,
+            "win_rate": 35.2,
             "rank": 45
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1068,
+            "elo": 1067,
             "win_rate": 25.9,
             "rank": 100
           },
@@ -851,43 +851,43 @@
             "arena": "models",
             "category": "codecategories",
             "elo": 1187,
-            "win_rate": 31.4,
+            "win_rate": 31.3,
             "rank": 95
           },
           {
             "arena": "models",
             "category": "dataviz",
             "elo": 1103,
-            "win_rate": 28.6,
+            "win_rate": 28.7,
             "rank": 109
           },
           {
             "arena": "models",
             "category": "gamedev",
             "elo": 1060,
-            "win_rate": 26.5,
-            "rank": 107
+            "win_rate": 26.4,
+            "rank": 109
           },
           {
             "arena": "models",
             "category": "svg",
             "elo": 1116,
-            "win_rate": 26,
+            "win_rate": 26.1,
             "rank": 79
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1134,
-            "win_rate": 32,
+            "elo": 1133,
+            "win_rate": 31.9,
             "rank": 88
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1203,
-            "win_rate": 34.2,
-            "rank": 96
+            "elo": 1202,
+            "win_rate": 34.1,
+            "rank": 97
           }
         ],
         "artificial_analysis": {
@@ -1168,6 +1168,73 @@
         "/api/v1/messages",
         "/api/v1/responses"
       ]
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "canonical_slug": "stealth/tinsel-alpha",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Tinsel Alpha",
+      "created": 1796352012,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "file",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max"
+        ],
+        "default_effort": "max"
+      }
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -1856,15 +1923,15 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1087,
-                "win_rate": 34.1,
+                "elo": 1095,
+                "win_rate": 34.8,
                 "rank": 44
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1082,
-                "win_rate": 36.9,
+                "elo": 1081,
+                "win_rate": 36.8,
                 "rank": 97
               },
               {
@@ -1877,7 +1944,7 @@
               {
                 "arena": "models",
                 "category": "codecategories",
-                "elo": 1182,
+                "elo": 1183,
                 "win_rate": 34.9,
                 "rank": 100
               },
@@ -1891,9 +1958,9 @@
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1096,
-                "win_rate": 34.4,
-                "rank": 93
+                "elo": 1097,
+                "win_rate": 34.3,
+                "rank": 95
               },
               {
                 "arena": "models",
@@ -1907,7 +1974,7 @@
                 "category": "uicomponent",
                 "elo": 1118,
                 "win_rate": 35.3,
-                "rank": 98
+                "rank": 97
               },
               {
                 "arena": "models",
@@ -2082,21 +2149,21 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 908,
-                "win_rate": 20.9,
+                "elo": 909,
+                "win_rate": 21.5,
                 "rank": 35
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1080,
-                "win_rate": 34.7,
+                "elo": 1086,
+                "win_rate": 35.2,
                 "rank": 45
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1068,
+                "elo": 1067,
                 "win_rate": 25.9,
                 "rank": 100
               },
@@ -2104,43 +2171,43 @@
                 "arena": "models",
                 "category": "codecategories",
                 "elo": 1187,
-                "win_rate": 31.4,
+                "win_rate": 31.3,
                 "rank": 95
               },
               {
                 "arena": "models",
                 "category": "dataviz",
                 "elo": 1103,
-                "win_rate": 28.6,
+                "win_rate": 28.7,
                 "rank": 109
               },
               {
                 "arena": "models",
                 "category": "gamedev",
                 "elo": 1060,
-                "win_rate": 26.5,
-                "rank": 107
+                "win_rate": 26.4,
+                "rank": 109
               },
               {
                 "arena": "models",
                 "category": "svg",
                 "elo": 1116,
-                "win_rate": 26,
+                "win_rate": 26.1,
                 "rank": 79
               },
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1134,
-                "win_rate": 32,
+                "elo": 1133,
+                "win_rate": 31.9,
                 "rank": 88
               },
               {
                 "arena": "models",
                 "category": "website",
-                "elo": 1203,
-                "win_rate": 34.2,
-                "rank": 96
+                "elo": 1202,
+                "win_rate": 34.1,
+                "rank": 97
               }
             ],
             "artificial_analysis": {
@@ -2448,6 +2515,79 @@
         }
       ]
     },
+    "stealth": {
+      "name": "stealth",
+      "count": 1,
+      "models": [
+        {
+          "id": "stealth/tinsel-alpha",
+          "canonical_slug": "stealth/tinsel-alpha",
+          "hugging_face_id": null,
+          "is_open_weight": false,
+          "name": "Tinsel Alpha",
+          "created": 1796352012,
+          "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "text+image+file+audio+video->text",
+            "input_modalities": [
+              "text",
+              "image",
+              "video",
+              "file",
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 943718,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ],
+          "reasoning": {
+            "mandatory": true,
+            "supported_efforts": [
+              "max"
+            ],
+            "default_effort": "max"
+          }
+        }
+      ]
+    },
     "~recursive": {
       "name": "~recursive",
       "count": 1,
@@ -2519,5 +2659,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T20:08:35+00:00"
+  "updated_at": "2026-12-05T06:00:41+00:00"
 }
