@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 464,
+  "total_models": 470,
   "free_models_count": 15,
-  "paid_models_count": 449,
+  "paid_models_count": 455,
   "free_models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -536,9 +536,9 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1107,
-            "win_rate": 35.9,
-            "rank": 44
+            "elo": 1114,
+            "win_rate": 37.4,
+            "rank": 43
           },
           {
             "arena": "models",
@@ -550,7 +550,7 @@
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1092,
+            "elo": 1094,
             "win_rate": 39.2,
             "rank": 66
           },
@@ -564,9 +564,9 @@
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1134,
+            "elo": 1135,
             "win_rate": 37.4,
-            "rank": 95
+            "rank": 94
           },
           {
             "arena": "models",
@@ -585,9 +585,9 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1117,
+            "elo": 1118,
             "win_rate": 35.3,
-            "rank": 99
+            "rank": 98
           },
           {
             "arena": "models",
@@ -762,28 +762,28 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 910,
-            "win_rate": 21.3,
-            "rank": 35
+            "elo": 909,
+            "win_rate": 21.2,
+            "rank": 36
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1085,
-            "win_rate": 35.3,
+            "elo": 1090,
+            "win_rate": 35.7,
             "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1068,
-            "win_rate": 25.9,
-            "rank": 101
+            "elo": 1071,
+            "win_rate": 26.2,
+            "rank": 100
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1186,
+            "elo": 1187,
             "win_rate": 31.3,
             "rank": 96
           },
@@ -877,6 +877,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_completion_tokens",
         "max_tokens",
@@ -948,6 +949,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "min_p",
@@ -1151,7 +1153,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2026-12-08",
       "links": {
         "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
       },
@@ -1783,9 +1785,9 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1107,
-                "win_rate": 35.9,
-                "rank": 44
+                "elo": 1114,
+                "win_rate": 37.4,
+                "rank": 43
               },
               {
                 "arena": "models",
@@ -1797,7 +1799,7 @@
               {
                 "arena": "models",
                 "category": "asciiart",
-                "elo": 1092,
+                "elo": 1094,
                 "win_rate": 39.2,
                 "rank": 66
               },
@@ -1811,9 +1813,9 @@
               {
                 "arena": "models",
                 "category": "dataviz",
-                "elo": 1134,
+                "elo": 1135,
                 "win_rate": 37.4,
-                "rank": 95
+                "rank": 94
               },
               {
                 "arena": "models",
@@ -1832,9 +1834,9 @@
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1117,
+                "elo": 1118,
                 "win_rate": 35.3,
-                "rank": 99
+                "rank": 98
               },
               {
                 "arena": "models",
@@ -2009,28 +2011,28 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 910,
-                "win_rate": 21.3,
-                "rank": 35
+                "elo": 909,
+                "win_rate": 21.2,
+                "rank": 36
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1085,
-                "win_rate": 35.3,
+                "elo": 1090,
+                "win_rate": 35.7,
                 "rank": 46
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1068,
-                "win_rate": 25.9,
-                "rank": 101
+                "elo": 1071,
+                "win_rate": 26.2,
+                "rank": 100
               },
               {
                 "arena": "models",
                 "category": "codecategories",
-                "elo": 1186,
+                "elo": 1187,
                 "win_rate": 31.3,
                 "rank": 96
               },
@@ -2130,6 +2132,7 @@
           "supported_parameters": [
             "frequency_penalty",
             "include_reasoning",
+            "logit_bias",
             "logprobs",
             "max_completion_tokens",
             "max_tokens",
@@ -2207,6 +2210,7 @@
           "supported_parameters": [
             "frequency_penalty",
             "include_reasoning",
+            "logit_bias",
             "logprobs",
             "max_tokens",
             "min_p",
@@ -2428,7 +2432,7 @@
           "default_parameters": {},
           "supported_voices": null,
           "knowledge_cutoff": null,
-          "expiration_date": null,
+          "expiration_date": "2026-12-08",
           "links": {
             "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
           },
@@ -2519,5 +2523,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T06:14:40+00:00"
+  "updated_at": "2026-12-08T01:00:19+00:00"
 }
