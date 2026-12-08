@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 471,
+  "total_models": 476,
   "free_models_count": 15,
-  "paid_models_count": 456,
+  "paid_models_count": 461,
   "free_models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -384,6 +384,81 @@
       }
     },
     {
+      "id": "meta/muse-ember-1.1:free",
+      "canonical_slug": "meta/muse-ember-1.1-20261208",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "created": 1796741635,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "file",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 524288,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
       "hugging_face_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
@@ -762,8 +837,8 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 909,
-            "win_rate": 21.2,
+            "elo": 907,
+            "win_rate": 21,
             "rank": 36
           },
           {
@@ -776,14 +851,14 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1071,
-            "win_rate": 26.2,
-            "rank": 100
+            "elo": 1069,
+            "win_rate": 26,
+            "rank": 101
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1187,
+            "elo": 1186,
             "win_rate": 31.3,
             "rank": 96
           },
@@ -811,16 +886,16 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1128,
+            "elo": 1127,
             "win_rate": 31.2,
-            "rank": 90
+            "rank": 93
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1203,
-            "win_rate": 34.2,
-            "rank": 96
+            "elo": 1202,
+            "win_rate": 34.1,
+            "rank": 97
           }
         ],
         "artificial_analysis": {
@@ -1103,73 +1178,6 @@
         "/api/v1/messages",
         "/api/v1/responses"
       ]
-    },
-    {
-      "id": "stealth/tinsel-alpha",
-      "canonical_slug": "stealth/tinsel-alpha",
-      "hugging_face_id": null,
-      "is_open_weight": false,
-      "name": "Tinsel Alpha",
-      "created": 1796352012,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-08",
-      "links": {
-        "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": true,
-        "supported_efforts": [
-          "max"
-        ],
-        "default_effort": "max"
-      }
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -1628,6 +1636,87 @@
         }
       ]
     },
+    "meta": {
+      "name": "meta",
+      "count": 1,
+      "models": [
+        {
+          "id": "meta/muse-ember-1.1:free",
+          "canonical_slug": "meta/muse-ember-1.1-20261208",
+          "hugging_face_id": null,
+          "is_open_weight": false,
+          "name": "Meta: Muse Ember 1.1 (free)",
+          "created": 1796741635,
+          "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "text+image+file+audio+video->text",
+            "input_modalities": [
+              "text",
+              "image",
+              "video",
+              "file",
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 524288,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_p"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ],
+          "reasoning": {
+            "mandatory": true,
+            "supported_efforts": [
+              "max",
+              "xhigh",
+              "high",
+              "medium",
+              "low",
+              "minimal"
+            ],
+            "default_effort": "max"
+          }
+        }
+      ]
+    },
     "nvidia": {
       "name": "nvidia",
       "count": 4,
@@ -2011,8 +2100,8 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 909,
-                "win_rate": 21.2,
+                "elo": 907,
+                "win_rate": 21,
                 "rank": 36
               },
               {
@@ -2025,14 +2114,14 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1071,
-                "win_rate": 26.2,
-                "rank": 100
+                "elo": 1069,
+                "win_rate": 26,
+                "rank": 101
               },
               {
                 "arena": "models",
                 "category": "codecategories",
-                "elo": 1187,
+                "elo": 1186,
                 "win_rate": 31.3,
                 "rank": 96
               },
@@ -2060,16 +2149,16 @@
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1128,
+                "elo": 1127,
                 "win_rate": 31.2,
-                "rank": 90
+                "rank": 93
               },
               {
                 "arena": "models",
                 "category": "website",
-                "elo": 1203,
-                "win_rate": 34.2,
-                "rank": 96
+                "elo": 1202,
+                "win_rate": 34.1,
+                "rank": 97
               }
             ],
             "artificial_analysis": {
@@ -2379,79 +2468,6 @@
         }
       ]
     },
-    "stealth": {
-      "name": "stealth",
-      "count": 1,
-      "models": [
-        {
-          "id": "stealth/tinsel-alpha",
-          "canonical_slug": "stealth/tinsel-alpha",
-          "hugging_face_id": null,
-          "is_open_weight": false,
-          "name": "Tinsel Alpha",
-          "created": 1796352012,
-          "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-          "context_length": 1048576,
-          "architecture": {
-            "modality": "text+image+file+audio+video->text",
-            "input_modalities": [
-              "text",
-              "image",
-              "video",
-              "file",
-              "audio"
-            ],
-            "output_modalities": [
-              "text"
-            ],
-            "tokenizer": "Other",
-            "instruct_type": null
-          },
-          "pricing": {
-            "prompt": "0",
-            "completion": "0"
-          },
-          "top_provider": {
-            "context_length": 1048576,
-            "max_completion_tokens": 943718,
-            "is_moderated": false
-          },
-          "per_request_limits": null,
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_p"
-          ],
-          "default_parameters": {},
-          "supported_voices": null,
-          "knowledge_cutoff": null,
-          "expiration_date": "2026-12-08",
-          "links": {
-            "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
-          },
-          "endpoints": [
-            "/api/v1/chat/completions",
-            "/api/v1/completions",
-            "/api/v1/messages",
-            "/api/v1/responses"
-          ],
-          "reasoning": {
-            "mandatory": true,
-            "supported_efforts": [
-              "max"
-            ],
-            "default_effort": "max"
-          }
-        }
-      ]
-    },
     "~recursive": {
       "name": "~recursive",
       "count": 1,
@@ -2523,5 +2539,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T09:50:23+00:00"
+  "updated_at": "2026-12-08T22:52:03+00:00"
 }
