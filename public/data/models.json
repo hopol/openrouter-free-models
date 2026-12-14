@@ -1,7 +1,7 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 466,
-  "free_models_count": 14,
+  "total_models": 468,
+  "free_models_count": 16,
   "paid_models_count": 452,
   "free_models": [
     {
@@ -620,12 +620,12 @@
             "category": "spreadsheet",
             "elo": 1143,
             "win_rate": 45.5,
-            "rank": 26
+            "rank": 24
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1073,
+            "elo": 1071,
             "win_rate": 36.8,
             "rank": 99
           },
@@ -653,7 +653,7 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1088,
+            "elo": 1089,
             "win_rate": 34.3,
             "rank": 98
           },
@@ -844,8 +844,8 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 880,
-            "win_rate": 19.9,
+            "elo": 877,
+            "win_rate": 19.8,
             "rank": 37
           },
           {
@@ -865,8 +865,8 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1055,
-            "win_rate": 25.4,
+            "elo": 1053,
+            "win_rate": 25.3,
             "rank": 102
           },
           {
@@ -886,15 +886,15 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1054,
-            "win_rate": 26.4,
+            "elo": 1055,
+            "win_rate": 26.3,
             "rank": 110
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1116,
-            "win_rate": 25.6,
+            "elo": 1115,
+            "win_rate": 25.5,
             "rank": 81
           },
           {
@@ -1112,6 +1112,192 @@
       ]
     },
     {
+      "id": "z-ai/glm-5.3:free",
+      "canonical_slug": "z-ai/glm-5.3-20260816",
+      "hugging_face_id": "zai-org/GLM-5.3",
+      "is_open_weight": true,
+      "name": "Z.ai: GLM 5.3 (free)",
+      "created": 1787086655,
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/z-ai/glm-5.3-20260816/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "agents",
+            "category": "mobileapps",
+            "elo": 1177,
+            "win_rate": 52.2,
+            "rank": 30
+          },
+          {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1201,
+            "win_rate": 52.7,
+            "rank": 21
+          },
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1267,
+            "win_rate": 55.4,
+            "rank": 23
+          },
+          {
+            "arena": "models",
+            "category": "asciiart",
+            "elo": 1177,
+            "win_rate": 46,
+            "rank": 29
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1338,
+            "win_rate": 52,
+            "rank": 26
+          },
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1246,
+            "win_rate": 50.4,
+            "rank": 39
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1260,
+            "win_rate": 50.4,
+            "rank": 27
+          },
+          {
+            "arena": "models",
+            "category": "svg",
+            "elo": 1291,
+            "win_rate": 50.6,
+            "rank": 23
+          },
+          {
+            "arena": "models",
+            "category": "uicomponent",
+            "elo": 1275,
+            "win_rate": 53.2,
+            "rank": 27
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1328,
+            "win_rate": 52.1,
+            "rank": 26
+          },
+          {
+            "arena": "agents",
+            "category": "htmlslides",
+            "elo": 1189,
+            "win_rate": 39.1,
+            "rank": 2
+          },
+          {
+            "arena": "agents",
+            "category": "python-pptxslides",
+            "elo": 1216,
+            "win_rate": 47.6,
+            "rank": 10
+          },
+          {
+            "arena": "agents",
+            "category": "webapps",
+            "elo": 1270,
+            "win_rate": 54.2,
+            "rank": 8
+          }
+        ],
+        "artificial_analysis": {
+          "intelligence_index": 32,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 42,
+          "strategy_and_ops_index": 47,
+          "legal_index": 36,
+          "healthcare_and_medical_index": 39,
+          "engineering_index": 38,
+          "economics_index": 37,
+          "cyber_index": 36,
+          "openness_index": 33,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
       "id": "~recursive/flint-latest:free",
       "canonical_slug": "~recursive/flint-latest",
       "alias_target": {
@@ -1173,6 +1359,86 @@
       ],
       "reasoning": {
         "mandatory": true
+      }
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "canonical_slug": "~z-ai/glm-latest",
+      "alias_target": {
+        "slug": "z-ai/glm-5.3",
+        "name": "Z.ai: GLM 5.3"
+      },
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Z.ai: GLM Latest (free)",
+      "created": 1787151053,
+      "description": "This model always redirects to the latest GLM model from Z.ai.",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Router",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
       }
     }
   ],
@@ -1815,12 +2081,12 @@
                 "category": "spreadsheet",
                 "elo": 1143,
                 "win_rate": 45.5,
-                "rank": 26
+                "rank": 24
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1073,
+                "elo": 1071,
                 "win_rate": 36.8,
                 "rank": 99
               },
@@ -1848,7 +2114,7 @@
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1088,
+                "elo": 1089,
                 "win_rate": 34.3,
                 "rank": 98
               },
@@ -2039,8 +2305,8 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 880,
-                "win_rate": 19.9,
+                "elo": 877,
+                "win_rate": 19.8,
                 "rank": 37
               },
               {
@@ -2060,8 +2326,8 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1055,
-                "win_rate": 25.4,
+                "elo": 1053,
+                "win_rate": 25.3,
                 "rank": 102
               },
               {
@@ -2081,15 +2347,15 @@
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1054,
-                "win_rate": 26.4,
+                "elo": 1055,
+                "win_rate": 26.3,
                 "rank": 110
               },
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1116,
-                "win_rate": 25.6,
+                "elo": 1115,
+                "win_rate": 25.5,
                 "rank": 81
               },
               {
@@ -2326,6 +2592,198 @@
         }
       ]
     },
+    "z-ai": {
+      "name": "z-ai",
+      "count": 1,
+      "models": [
+        {
+          "id": "z-ai/glm-5.3:free",
+          "canonical_slug": "z-ai/glm-5.3-20260816",
+          "hugging_face_id": "zai-org/GLM-5.3",
+          "is_open_weight": true,
+          "name": "Z.ai: GLM 5.3 (free)",
+          "created": 1787086655,
+          "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "text->text",
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 943718,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_p"
+          ],
+          "default_parameters": {
+            "temperature": 1,
+            "top_p": 0.95
+          },
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/z-ai/glm-5.3-20260816/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ],
+          "benchmarks": {
+            "design_arena": [
+              {
+                "arena": "agents",
+                "category": "mobileapps",
+                "elo": 1177,
+                "win_rate": 52.2,
+                "rank": 30
+              },
+              {
+                "arena": "agents",
+                "category": "pdf",
+                "elo": 1201,
+                "win_rate": 52.7,
+                "rank": 21
+              },
+              {
+                "arena": "models",
+                "category": "3d",
+                "elo": 1267,
+                "win_rate": 55.4,
+                "rank": 23
+              },
+              {
+                "arena": "models",
+                "category": "asciiart",
+                "elo": 1177,
+                "win_rate": 46,
+                "rank": 29
+              },
+              {
+                "arena": "models",
+                "category": "codecategories",
+                "elo": 1338,
+                "win_rate": 52,
+                "rank": 26
+              },
+              {
+                "arena": "models",
+                "category": "dataviz",
+                "elo": 1246,
+                "win_rate": 50.4,
+                "rank": 39
+              },
+              {
+                "arena": "models",
+                "category": "gamedev",
+                "elo": 1260,
+                "win_rate": 50.4,
+                "rank": 27
+              },
+              {
+                "arena": "models",
+                "category": "svg",
+                "elo": 1291,
+                "win_rate": 50.6,
+                "rank": 23
+              },
+              {
+                "arena": "models",
+                "category": "uicomponent",
+                "elo": 1275,
+                "win_rate": 53.2,
+                "rank": 27
+              },
+              {
+                "arena": "models",
+                "category": "website",
+                "elo": 1328,
+                "win_rate": 52.1,
+                "rank": 26
+              },
+              {
+                "arena": "agents",
+                "category": "htmlslides",
+                "elo": 1189,
+                "win_rate": 39.1,
+                "rank": 2
+              },
+              {
+                "arena": "agents",
+                "category": "python-pptxslides",
+                "elo": 1216,
+                "win_rate": 47.6,
+                "rank": 10
+              },
+              {
+                "arena": "agents",
+                "category": "webapps",
+                "elo": 1270,
+                "win_rate": 54.2,
+                "rank": 8
+              }
+            ],
+            "artificial_analysis": {
+              "intelligence_index": 32,
+              "coding_index": null,
+              "agentic_index": null,
+              "finance_and_accounting_index": 42,
+              "strategy_and_ops_index": 47,
+              "legal_index": 36,
+              "healthcare_and_medical_index": 39,
+              "engineering_index": 38,
+              "economics_index": 37,
+              "cyber_index": 36,
+              "openness_index": 33,
+              "multilingual_index": null,
+              "decision_index": null
+            }
+          },
+          "reasoning": {
+            "mandatory": true,
+            "default_enabled": true,
+            "supported_efforts": [
+              "max",
+              "high",
+              "low"
+            ],
+            "default_effort": "max"
+          }
+        }
+      ]
+    },
     "~recursive": {
       "name": "~recursive",
       "count": 1,
@@ -2395,7 +2853,93 @@
           }
         }
       ]
+    },
+    "~z-ai": {
+      "name": "~z-ai",
+      "count": 1,
+      "models": [
+        {
+          "id": "~z-ai/glm-latest:free",
+          "canonical_slug": "~z-ai/glm-latest",
+          "alias_target": {
+            "slug": "z-ai/glm-5.3",
+            "name": "Z.ai: GLM 5.3"
+          },
+          "hugging_face_id": null,
+          "is_open_weight": false,
+          "name": "Z.ai: GLM Latest (free)",
+          "created": 1787151053,
+          "description": "This model always redirects to the latest GLM model from Z.ai.",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "text->text",
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Router",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 943718,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_p"
+          ],
+          "default_parameters": {
+            "temperature": 1,
+            "top_p": 0.95
+          },
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ],
+          "reasoning": {
+            "mandatory": true,
+            "default_enabled": true,
+            "supported_efforts": [
+              "max",
+              "high",
+              "low"
+            ],
+            "default_effort": "max"
+          }
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-14T02:59:31+00:00"
+  "updated_at": "2026-12-14T12:27:45+00:00"
 }
