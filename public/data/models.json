@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
   "total_models": 473,
-  "free_models_count": 18,
-  "paid_models_count": 455,
+  "free_models_count": 17,
+  "paid_models_count": 456,
   "free_models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -437,81 +437,6 @@
       },
       "reasoning": {
         "mandatory": true
-      }
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "canonical_slug": "meta/muse-ember-1.1-20261208",
-      "hugging_face_id": null,
-      "is_open_weight": false,
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "created": 1796741635,
-      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 524288,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-16",
-      "links": {
-        "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": true,
-        "supported_efforts": [
-          "max",
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal"
-        ],
-        "default_effort": "max"
       }
     },
     {
@@ -2001,87 +1926,6 @@
         }
       ]
     },
-    "meta": {
-      "name": "meta",
-      "count": 1,
-      "models": [
-        {
-          "id": "meta/muse-ember-1.1:free",
-          "canonical_slug": "meta/muse-ember-1.1-20261208",
-          "hugging_face_id": null,
-          "is_open_weight": false,
-          "name": "Meta: Muse Ember 1.1 (free)",
-          "created": 1796741635,
-          "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
-          "context_length": 1048576,
-          "architecture": {
-            "modality": "text+image+file+audio+video->text",
-            "input_modalities": [
-              "text",
-              "image",
-              "video",
-              "file",
-              "audio"
-            ],
-            "output_modalities": [
-              "text"
-            ],
-            "tokenizer": "Other",
-            "instruct_type": null
-          },
-          "pricing": {
-            "prompt": "0",
-            "completion": "0"
-          },
-          "top_provider": {
-            "context_length": 1048576,
-            "max_completion_tokens": 524288,
-            "is_moderated": false
-          },
-          "per_request_limits": null,
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "repetition_penalty",
-            "response_format",
-            "seed",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_k",
-            "top_p"
-          ],
-          "default_parameters": {},
-          "supported_voices": null,
-          "knowledge_cutoff": null,
-          "expiration_date": "2026-12-16",
-          "links": {
-            "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
-          },
-          "endpoints": [
-            "/api/v1/chat/completions",
-            "/api/v1/completions",
-            "/api/v1/messages",
-            "/api/v1/responses"
-          ],
-          "reasoning": {
-            "mandatory": true,
-            "supported_efforts": [
-              "max",
-              "xhigh",
-              "high",
-              "medium",
-              "low",
-              "minimal"
-            ],
-            "default_effort": "max"
-          }
-        }
-      ]
-    },
     "nvidia": {
       "name": "nvidia",
       "count": 4,
@@ -3163,5 +3007,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T05:26:12+00:00"
+  "updated_at": "2026-12-16T10:59:30+00:00"
 }
