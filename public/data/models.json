@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 469,
-  "free_models_count": 16,
-  "paid_models_count": 453,
+  "total_models": 473,
+  "free_models_count": 18,
+  "paid_models_count": 455,
   "free_models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -296,6 +296,60 @@
       ]
     },
     {
+      "id": "google/lyria-4",
+      "canonical_slug": "google/lyria-4-20261215",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Google: Lyria 4",
+      "created": 1797376078,
+      "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+audio->text+audio",
+        "input_modalities": [
+          "text",
+          "audio"
+        ],
+        "output_modalities": [
+          "text",
+          "audio"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0.1"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "max_tokens",
+        "response_format",
+        "seed",
+        "temperature",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/google/lyria-4-20261215/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ]
+    },
+    {
       "id": "liquid/lfm-3-1.7b:free",
       "canonical_slug": "liquid/lfm-3-1.7b-20261106",
       "hugging_face_id": "LiquidAI/LFM3-1.7B",
@@ -437,7 +491,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2026-12-16",
       "links": {
         "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
       },
@@ -613,7 +667,7 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1130,
+            "elo": 1128,
             "win_rate": 39.1,
             "rank": 42
           },
@@ -627,7 +681,7 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1073,
+            "elo": 1072,
             "win_rate": 36.8,
             "rank": 101
           },
@@ -656,7 +710,7 @@
             "arena": "models",
             "category": "gamedev",
             "elo": 1086,
-            "win_rate": 34.3,
+            "win_rate": 34.2,
             "rank": 100
           },
           {
@@ -846,22 +900,22 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 870,
-            "win_rate": 19.4,
+            "elo": 871,
+            "win_rate": 19.5,
             "rank": 37
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1138,
+            "elo": 1137,
             "win_rate": 40.9,
             "rank": 42
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1070,
-            "win_rate": 34.3,
+            "elo": 1065,
+            "win_rate": 33.5,
             "rank": 48
           },
           {
@@ -874,8 +928,8 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1057,
-            "win_rate": 25.4,
+            "elo": 1053,
+            "win_rate": 25.1,
             "rank": 104
           },
           {
@@ -902,8 +956,8 @@
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1112,
-            "win_rate": 25.3,
+            "elo": 1111,
+            "win_rate": 25.2,
             "rank": 85
           },
           {
@@ -1073,6 +1127,54 @@
       }
     },
     {
+      "id": "scaledown/toolcall-fast:free",
+      "canonical_slug": "scaledown/toolcall-fast-20261215",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "created": 1797356898,
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "context_length": 100000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 100000,
+        "max_completion_tokens": 90000,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "tool_choice",
+        "tools"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ]
+    },
+    {
       "id": "scaledown/toolcall:free",
       "canonical_slug": "scaledown/toolcall-20261201",
       "hugging_face_id": null,
@@ -1197,14 +1299,14 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1209,
-            "win_rate": 53.9,
-            "rank": 20
+            "elo": 1212,
+            "win_rate": 54.5,
+            "rank": 19
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1269,
+            "elo": 1268,
             "win_rate": 55.4,
             "rank": 25
           },
@@ -1232,7 +1334,7 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1257,
+            "elo": 1256,
             "win_rate": 50.4,
             "rank": 29
           },
@@ -1254,7 +1356,7 @@
             "arena": "models",
             "category": "website",
             "elo": 1328,
-            "win_rate": 52.1,
+            "win_rate": 52.2,
             "rank": 28
           },
           {
@@ -1269,14 +1371,14 @@
             "category": "python-pptxslides",
             "elo": 1187,
             "win_rate": 42.9,
-            "rank": 13
+            "rank": 14
           },
           {
             "arena": "agents",
             "category": "webapps",
             "elo": 1270,
             "win_rate": 54.2,
-            "rank": 9
+            "rank": 10
           }
         ],
         "artificial_analysis": {
@@ -1454,7 +1556,7 @@
   "companies": {
     "google": {
       "name": "google",
-      "count": 4,
+      "count": 5,
       "models": [
         {
           "id": "google/gemma-4-26b-a4b-it:free",
@@ -1746,6 +1848,60 @@
             "/api/v1/messages",
             "/api/v1/responses"
           ]
+        },
+        {
+          "id": "google/lyria-4",
+          "canonical_slug": "google/lyria-4-20261215",
+          "hugging_face_id": null,
+          "is_open_weight": false,
+          "name": "Google: Lyria 4",
+          "created": 1797376078,
+          "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "text+audio->text+audio",
+            "input_modalities": [
+              "text",
+              "audio"
+            ],
+            "output_modalities": [
+              "text",
+              "audio"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0",
+            "request": "0.1"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 65536,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "max_tokens",
+            "response_format",
+            "seed",
+            "temperature",
+            "top_p"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/google/lyria-4-20261215/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ]
         }
       ]
     },
@@ -1901,7 +2057,7 @@
           "default_parameters": {},
           "supported_voices": null,
           "knowledge_cutoff": null,
-          "expiration_date": null,
+          "expiration_date": "2026-12-16",
           "links": {
             "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
           },
@@ -2083,7 +2239,7 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1130,
+                "elo": 1128,
                 "win_rate": 39.1,
                 "rank": 42
               },
@@ -2097,7 +2253,7 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1073,
+                "elo": 1072,
                 "win_rate": 36.8,
                 "rank": 101
               },
@@ -2126,7 +2282,7 @@
                 "arena": "models",
                 "category": "gamedev",
                 "elo": 1086,
-                "win_rate": 34.3,
+                "win_rate": 34.2,
                 "rank": 100
               },
               {
@@ -2316,22 +2472,22 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 870,
-                "win_rate": 19.4,
+                "elo": 871,
+                "win_rate": 19.5,
                 "rank": 37
               },
               {
                 "arena": "agents",
                 "category": "mobileapps",
-                "elo": 1138,
+                "elo": 1137,
                 "win_rate": 40.9,
                 "rank": 42
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1070,
-                "win_rate": 34.3,
+                "elo": 1065,
+                "win_rate": 33.5,
                 "rank": 48
               },
               {
@@ -2344,8 +2500,8 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1057,
-                "win_rate": 25.4,
+                "elo": 1053,
+                "win_rate": 25.1,
                 "rank": 104
               },
               {
@@ -2372,8 +2528,8 @@
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1112,
-                "win_rate": 25.3,
+                "elo": 1111,
+                "win_rate": 25.2,
                 "rank": 85
               },
               {
@@ -2558,8 +2714,56 @@
     },
     "scaledown": {
       "name": "scaledown",
-      "count": 1,
+      "count": 2,
       "models": [
+        {
+          "id": "scaledown/toolcall-fast:free",
+          "canonical_slug": "scaledown/toolcall-fast-20261215",
+          "hugging_face_id": null,
+          "is_open_weight": false,
+          "name": "ScaleDown: Toolcall Fast (free)",
+          "created": 1797356898,
+          "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+          "context_length": 100000,
+          "architecture": {
+            "modality": "text->text",
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 100000,
+            "max_completion_tokens": 90000,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "tool_choice",
+            "tools"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ]
+        },
         {
           "id": "scaledown/toolcall:free",
           "canonical_slug": "scaledown/toolcall-20261201",
@@ -2691,14 +2895,14 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1209,
-                "win_rate": 53.9,
-                "rank": 20
+                "elo": 1212,
+                "win_rate": 54.5,
+                "rank": 19
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1269,
+                "elo": 1268,
                 "win_rate": 55.4,
                 "rank": 25
               },
@@ -2726,7 +2930,7 @@
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1257,
+                "elo": 1256,
                 "win_rate": 50.4,
                 "rank": 29
               },
@@ -2748,7 +2952,7 @@
                 "arena": "models",
                 "category": "website",
                 "elo": 1328,
-                "win_rate": 52.1,
+                "win_rate": 52.2,
                 "rank": 28
               },
               {
@@ -2763,14 +2967,14 @@
                 "category": "python-pptxslides",
                 "elo": 1187,
                 "win_rate": 42.9,
-                "rank": 13
+                "rank": 14
               },
               {
                 "arena": "agents",
                 "category": "webapps",
                 "elo": 1270,
                 "win_rate": 54.2,
-                "rank": 9
+                "rank": 10
               }
             ],
             "artificial_analysis": {
@@ -2959,5 +3163,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-15T18:19:38+00:00"
+  "updated_at": "2026-12-16T05:26:12+00:00"
 }
