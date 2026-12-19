@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 475,
-  "free_models_count": 17,
-  "paid_models_count": 458,
+  "total_models": 479,
+  "free_models_count": 18,
+  "paid_models_count": 461,
   "free_models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -610,7 +610,7 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1071,
+            "elo": 1069,
             "win_rate": 36.8,
             "rank": 103
           },
@@ -639,7 +639,7 @@
             "arena": "models",
             "category": "gamedev",
             "elo": 1084,
-            "win_rate": 34.3,
+            "win_rate": 34.2,
             "rank": 103
           },
           {
@@ -652,9 +652,9 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1117,
+            "elo": 1118,
             "win_rate": 35.3,
-            "rank": 99
+            "rank": 98
           },
           {
             "arena": "models",
@@ -831,22 +831,22 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 879,
-            "win_rate": 20.3,
+            "elo": 878,
+            "win_rate": 20.2,
             "rank": 37
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1125,
-            "win_rate": 38.9,
-            "rank": 48
+            "elo": 1122,
+            "win_rate": 38.4,
+            "rank": 50
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1062,
-            "win_rate": 32.8,
+            "elo": 1065,
+            "win_rate": 33.2,
             "rank": 48
           },
           {
@@ -859,7 +859,7 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1055,
+            "elo": 1052,
             "win_rate": 25.1,
             "rank": 106
           },
@@ -882,13 +882,13 @@
             "category": "gamedev",
             "elo": 1049,
             "win_rate": 26.1,
-            "rank": 116
+            "rank": 117
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1112,
-            "win_rate": 25.2,
+            "elo": 1111,
+            "win_rate": 25.1,
             "rank": 85
           },
           {
@@ -902,7 +902,7 @@
             "arena": "models",
             "category": "website",
             "elo": 1204,
-            "win_rate": 34.3,
+            "win_rate": 34.2,
             "rank": 102
           }
         ],
@@ -965,6 +965,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -997,6 +998,77 @@
         "/api/v1/messages",
         "/api/v1/responses"
       ]
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "is_open_weight": true,
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "created": 1797646072,
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/prime-intellect/intellect-4-20261218/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -1231,14 +1303,14 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1205,
-            "win_rate": 53.4,
-            "rank": 22
+            "elo": 1208,
+            "win_rate": 53.8,
+            "rank": 21
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1266,
+            "elo": 1264,
             "win_rate": 55.2,
             "rank": 28
           },
@@ -1268,12 +1340,12 @@
             "category": "gamedev",
             "elo": 1254,
             "win_rate": 50.3,
-            "rank": 32
+            "rank": 33
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1291,
+            "elo": 1292,
             "win_rate": 50.6,
             "rank": 24
           },
@@ -1287,8 +1359,8 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1328,
-            "win_rate": 52.2,
+            "elo": 1327,
+            "win_rate": 52.1,
             "rank": 30
           },
           {
@@ -1301,9 +1373,9 @@
           {
             "arena": "agents",
             "category": "python-pptxslides",
-            "elo": 1187,
-            "win_rate": 42.9,
-            "rank": 14
+            "elo": 1173,
+            "win_rate": 42.7,
+            "rank": 15
           },
           {
             "arena": "agents",
@@ -2109,7 +2181,7 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1071,
+                "elo": 1069,
                 "win_rate": 36.8,
                 "rank": 103
               },
@@ -2138,7 +2210,7 @@
                 "arena": "models",
                 "category": "gamedev",
                 "elo": 1084,
-                "win_rate": 34.3,
+                "win_rate": 34.2,
                 "rank": 103
               },
               {
@@ -2151,9 +2223,9 @@
               {
                 "arena": "models",
                 "category": "uicomponent",
-                "elo": 1117,
+                "elo": 1118,
                 "win_rate": 35.3,
-                "rank": 99
+                "rank": 98
               },
               {
                 "arena": "models",
@@ -2330,22 +2402,22 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 879,
-                "win_rate": 20.3,
+                "elo": 878,
+                "win_rate": 20.2,
                 "rank": 37
               },
               {
                 "arena": "agents",
                 "category": "mobileapps",
-                "elo": 1125,
-                "win_rate": 38.9,
-                "rank": 48
+                "elo": 1122,
+                "win_rate": 38.4,
+                "rank": 50
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1062,
-                "win_rate": 32.8,
+                "elo": 1065,
+                "win_rate": 33.2,
                 "rank": 48
               },
               {
@@ -2358,7 +2430,7 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1055,
+                "elo": 1052,
                 "win_rate": 25.1,
                 "rank": 106
               },
@@ -2381,13 +2453,13 @@
                 "category": "gamedev",
                 "elo": 1049,
                 "win_rate": 26.1,
-                "rank": 116
+                "rank": 117
               },
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1112,
-                "win_rate": 25.2,
+                "elo": 1111,
+                "win_rate": 25.1,
                 "rank": 85
               },
               {
@@ -2401,7 +2473,7 @@
                 "arena": "models",
                 "category": "website",
                 "elo": 1204,
-                "win_rate": 34.3,
+                "win_rate": 34.2,
                 "rank": 102
               }
             ],
@@ -2470,6 +2542,7 @@
             "max_completion_tokens",
             "max_tokens",
             "min_p",
+            "parallel_tool_calls",
             "presence_penalty",
             "reasoning",
             "reasoning_effort",
@@ -2502,6 +2575,83 @@
             "/api/v1/messages",
             "/api/v1/responses"
           ]
+        }
+      ]
+    },
+    "prime-intellect": {
+      "name": "prime-intellect",
+      "count": 1,
+      "models": [
+        {
+          "id": "prime-intellect/intellect-4:free",
+          "canonical_slug": "prime-intellect/intellect-4-20261218",
+          "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+          "is_open_weight": true,
+          "name": "Prime Intellect: INTELLECT-4 (free)",
+          "created": 1797646072,
+          "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "text->text",
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Other",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0",
+            "completion": "0"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 131072,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "parallel_tool_calls",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_logprobs",
+            "top_p"
+          ],
+          "default_parameters": {
+            "temperature": 1,
+            "top_p": 0.95
+          },
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "/api/v1/models/prime-intellect/intellect-4-20261218/endpoints"
+          },
+          "endpoints": [
+            "/api/v1/chat/completions",
+            "/api/v1/completions",
+            "/api/v1/messages",
+            "/api/v1/responses"
+          ],
+          "reasoning": {
+            "mandatory": true,
+            "supported_efforts": [
+              "max",
+              "high",
+              "low"
+            ],
+            "default_effort": "max"
+          }
         }
       ]
     },
@@ -2754,14 +2904,14 @@
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1205,
-                "win_rate": 53.4,
-                "rank": 22
+                "elo": 1208,
+                "win_rate": 53.8,
+                "rank": 21
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1266,
+                "elo": 1264,
                 "win_rate": 55.2,
                 "rank": 28
               },
@@ -2791,12 +2941,12 @@
                 "category": "gamedev",
                 "elo": 1254,
                 "win_rate": 50.3,
-                "rank": 32
+                "rank": 33
               },
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1291,
+                "elo": 1292,
                 "win_rate": 50.6,
                 "rank": 24
               },
@@ -2810,8 +2960,8 @@
               {
                 "arena": "models",
                 "category": "website",
-                "elo": 1328,
-                "win_rate": 52.2,
+                "elo": 1327,
+                "win_rate": 52.1,
                 "rank": 30
               },
               {
@@ -2824,9 +2974,9 @@
               {
                 "arena": "agents",
                 "category": "python-pptxslides",
-                "elo": 1187,
-                "win_rate": 42.9,
-                "rank": 14
+                "elo": 1173,
+                "win_rate": 42.7,
+                "rank": 15
               },
               {
                 "arena": "agents",
@@ -3023,5 +3173,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T03:52:55+00:00"
+  "updated_at": "2026-12-19T16:19:21+00:00"
 }
