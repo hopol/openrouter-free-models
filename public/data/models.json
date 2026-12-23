@@ -1,8 +1,8 @@
 {
   "source": "https://openrouter.ai/api/v1/models",
-  "total_models": 486,
-  "free_models_count": 19,
-  "paid_models_count": 467,
+  "total_models": 488,
+  "free_models_count": 18,
+  "paid_models_count": 470,
   "free_models": [
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -596,15 +596,15 @@
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1156,
-            "win_rate": 44.4,
+            "elo": 1158,
+            "win_rate": 44.7,
             "rank": 41
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1112,
-            "win_rate": 38.6,
+            "elo": 1115,
+            "win_rate": 39,
             "rank": 46
           },
           {
@@ -617,9 +617,9 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1066,
+            "elo": 1064,
             "win_rate": 36.7,
-            "rank": 107
+            "rank": 108
           },
           {
             "arena": "models",
@@ -645,16 +645,16 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1082,
+            "elo": 1074,
             "win_rate": 34.2,
-            "rank": 104
+            "rank": 106
           },
           {
             "arena": "models",
             "category": "svg",
             "elo": 1114,
             "win_rate": 32,
-            "rank": 83
+            "rank": 84
           },
           {
             "arena": "models",
@@ -666,7 +666,7 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1180,
+            "elo": 1181,
             "win_rate": 34.5,
             "rank": 113
           }
@@ -838,15 +838,15 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 852,
-            "win_rate": 19,
+            "elo": 850,
+            "win_rate": 18.9,
             "rank": 38
           },
           {
             "arena": "agents",
             "category": "fullstack",
-            "elo": 1113,
-            "win_rate": 23.9,
+            "elo": 1112,
+            "win_rate": 23.8,
             "rank": 47
           },
           {
@@ -854,7 +854,7 @@
             "category": "mobileapps",
             "elo": 1123,
             "win_rate": 38.4,
-            "rank": 52
+            "rank": 53
           },
           {
             "arena": "agents",
@@ -873,15 +873,15 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1051,
-            "win_rate": 25.1,
-            "rank": 110
+            "elo": 1047,
+            "win_rate": 24.9,
+            "rank": 111
           },
           {
             "arena": "models",
             "category": "codecategories",
             "elo": 1187,
-            "win_rate": 31.1,
+            "win_rate": 31,
             "rank": 105
           },
           {
@@ -894,16 +894,16 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1047,
+            "elo": 1040,
             "win_rate": 25.9,
-            "rank": 118
+            "rank": 119
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1113,
-            "win_rate": 25.4,
-            "rank": 85
+            "elo": 1114,
+            "win_rate": 25.5,
+            "rank": 83
           },
           {
             "arena": "models",
@@ -916,7 +916,7 @@
             "arena": "models",
             "category": "website",
             "elo": 1205,
-            "win_rate": 34.3,
+            "win_rate": 34.2,
             "rank": 104
           }
         ],
@@ -1228,54 +1228,6 @@
       }
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "canonical_slug": "scaledown/toolcall-fast-20261215",
-      "hugging_face_id": null,
-      "is_open_weight": false,
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "created": 1797356898,
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-      "context_length": 100000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 100000,
-        "max_completion_tokens": 90000,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "tool_choice",
-        "tools"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ]
-    },
-    {
       "id": "scaledown/toolcall:free",
       "canonical_slug": "scaledown/toolcall-20261201",
       "hugging_face_id": null,
@@ -1378,7 +1330,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-07",
       "links": {
         "details": "/api/v1/models/z-ai/glm-5.3-20260816/endpoints"
       },
@@ -1395,21 +1347,21 @@
             "category": "mobileapps",
             "elo": 1172,
             "win_rate": 52.2,
-            "rank": 34
+            "rank": 35
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1216,
+            "elo": 1215,
             "win_rate": 55.7,
             "rank": 21
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1261,
+            "elo": 1259,
             "win_rate": 55.1,
-            "rank": 31
+            "rank": 32
           },
           {
             "arena": "models",
@@ -1435,9 +1387,9 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1252,
+            "elo": 1244,
             "win_rate": 50.4,
-            "rank": 34
+            "rank": 35
           },
           {
             "arena": "models",
@@ -1633,7 +1585,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-07",
       "links": {
         "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
       },
@@ -2264,15 +2216,15 @@
               {
                 "arena": "agents",
                 "category": "mobileapps",
-                "elo": 1156,
-                "win_rate": 44.4,
+                "elo": 1158,
+                "win_rate": 44.7,
                 "rank": 41
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1112,
-                "win_rate": 38.6,
+                "elo": 1115,
+                "win_rate": 39,
                 "rank": 46
               },
               {
@@ -2285,9 +2237,9 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1066,
+                "elo": 1064,
                 "win_rate": 36.7,
-                "rank": 107
+                "rank": 108
               },
               {
                 "arena": "models",
@@ -2313,16 +2265,16 @@
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1082,
+                "elo": 1074,
                 "win_rate": 34.2,
-                "rank": 104
+                "rank": 106
               },
               {
                 "arena": "models",
                 "category": "svg",
                 "elo": 1114,
                 "win_rate": 32,
-                "rank": 83
+                "rank": 84
               },
               {
                 "arena": "models",
@@ -2334,7 +2286,7 @@
               {
                 "arena": "models",
                 "category": "website",
-                "elo": 1180,
+                "elo": 1181,
                 "win_rate": 34.5,
                 "rank": 113
               }
@@ -2506,15 +2458,15 @@
               {
                 "arena": "agents",
                 "category": "codetovideo",
-                "elo": 852,
-                "win_rate": 19,
+                "elo": 850,
+                "win_rate": 18.9,
                 "rank": 38
               },
               {
                 "arena": "agents",
                 "category": "fullstack",
-                "elo": 1113,
-                "win_rate": 23.9,
+                "elo": 1112,
+                "win_rate": 23.8,
                 "rank": 47
               },
               {
@@ -2522,7 +2474,7 @@
                 "category": "mobileapps",
                 "elo": 1123,
                 "win_rate": 38.4,
-                "rank": 52
+                "rank": 53
               },
               {
                 "arena": "agents",
@@ -2541,15 +2493,15 @@
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1051,
-                "win_rate": 25.1,
-                "rank": 110
+                "elo": 1047,
+                "win_rate": 24.9,
+                "rank": 111
               },
               {
                 "arena": "models",
                 "category": "codecategories",
                 "elo": 1187,
-                "win_rate": 31.1,
+                "win_rate": 31,
                 "rank": 105
               },
               {
@@ -2562,16 +2514,16 @@
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1047,
+                "elo": 1040,
                 "win_rate": 25.9,
-                "rank": 118
+                "rank": 119
               },
               {
                 "arena": "models",
                 "category": "svg",
-                "elo": 1113,
-                "win_rate": 25.4,
-                "rank": 85
+                "elo": 1114,
+                "win_rate": 25.5,
+                "rank": 83
               },
               {
                 "arena": "models",
@@ -2584,7 +2536,7 @@
                 "arena": "models",
                 "category": "website",
                 "elo": 1205,
-                "win_rate": 34.3,
+                "win_rate": 34.2,
                 "rank": 104
               }
             ],
@@ -2923,56 +2875,8 @@
     },
     "scaledown": {
       "name": "scaledown",
-      "count": 2,
+      "count": 1,
       "models": [
-        {
-          "id": "scaledown/toolcall-fast:free",
-          "canonical_slug": "scaledown/toolcall-fast-20261215",
-          "hugging_face_id": null,
-          "is_open_weight": false,
-          "name": "ScaleDown: Toolcall Fast (free)",
-          "created": 1797356898,
-          "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-          "context_length": 100000,
-          "architecture": {
-            "modality": "text->text",
-            "input_modalities": [
-              "text"
-            ],
-            "output_modalities": [
-              "text"
-            ],
-            "tokenizer": "Other",
-            "instruct_type": null
-          },
-          "pricing": {
-            "prompt": "0",
-            "completion": "0"
-          },
-          "top_provider": {
-            "context_length": 100000,
-            "max_completion_tokens": 90000,
-            "is_moderated": false
-          },
-          "per_request_limits": null,
-          "supported_parameters": [
-            "tool_choice",
-            "tools"
-          ],
-          "default_parameters": {},
-          "supported_voices": null,
-          "knowledge_cutoff": null,
-          "expiration_date": null,
-          "links": {
-            "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
-          },
-          "endpoints": [
-            "/api/v1/chat/completions",
-            "/api/v1/completions",
-            "/api/v1/messages",
-            "/api/v1/responses"
-          ]
-        },
         {
           "id": "scaledown/toolcall:free",
           "canonical_slug": "scaledown/toolcall-20261201",
@@ -3082,7 +2986,7 @@
           },
           "supported_voices": null,
           "knowledge_cutoff": null,
-          "expiration_date": null,
+          "expiration_date": "2027-01-07",
           "links": {
             "details": "/api/v1/models/z-ai/glm-5.3-20260816/endpoints"
           },
@@ -3099,21 +3003,21 @@
                 "category": "mobileapps",
                 "elo": 1172,
                 "win_rate": 52.2,
-                "rank": 34
+                "rank": 35
               },
               {
                 "arena": "agents",
                 "category": "pdf",
-                "elo": 1216,
+                "elo": 1215,
                 "win_rate": 55.7,
                 "rank": 21
               },
               {
                 "arena": "models",
                 "category": "3d",
-                "elo": 1261,
+                "elo": 1259,
                 "win_rate": 55.1,
-                "rank": 31
+                "rank": 32
               },
               {
                 "arena": "models",
@@ -3139,9 +3043,9 @@
               {
                 "arena": "models",
                 "category": "gamedev",
-                "elo": 1252,
+                "elo": 1244,
                 "win_rate": 50.4,
-                "rank": 34
+                "rank": 35
               },
               {
                 "arena": "models",
@@ -3349,7 +3253,7 @@
           },
           "supported_voices": null,
           "knowledge_cutoff": null,
-          "expiration_date": null,
+          "expiration_date": "2027-01-07",
           "links": {
             "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
           },
@@ -3373,5 +3277,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-22T18:34:00+00:00"
+  "updated_at": "2026-12-23T04:48:09+00:00"
 }
